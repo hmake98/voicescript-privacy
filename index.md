@@ -1,0 +1,58 @@
+# VoiceScript Privacy Policy
+
+_Last updated: 18 December 2026_
+
+VoiceScript ("the app") is a voice keyboard for Android that turns spoken Gujarati into Roman-letter text. This policy explains what data the app handles.
+
+**Contact:** hmake98 (GitHub) · harsh.make1998@gmail.com
+
+## What the app does with your data
+
+| Data | Why | Where it goes | How long |
+| --- | --- | --- | --- |
+| **Voice audio** | To turn your speech into text when you tap the mic | Captured by your phone's system speech recognizer. When the Gujarati voice pack is installed and "Use on-device recognition" is on, recognition runs on the phone and the audio is not sent anywhere. Otherwise the recognizer (normally Google's speech service) may send it to Google's servers. VoiceScript never receives, stores or uploads the audio. See [Google's privacy policy](https://policies.google.com/privacy) | Governed by Google's service, not VoiceScript |
+| **Transcript text** | To show you a preview and insert it | Stays in memory on your phone | Discarded when you insert, cancel or close the keyboard |
+| **Spelling settings, personal words and app language** | To apply your preferences | Stored on your phone only. They are not sent to any server | On the phone until you reset or uninstall |
+| **Text you ask the app to read aloud** (Read in Gujarati) | To translate and speak a message you paste, type or copy | Translated on your phone with Google ML Kit, and read by your phone's text-to-speech engine. The text is not sent to VoiceScript or to any server by the app. The first English-to-Gujarati translation downloads a model (about 30 MB) from Google, once | Kept only on screen; gone when you close the screen |
+| **Google account name, email and account ID** (only if you choose Sign in with Google) | To sign you in and show which account is signed in | Handled by Google Firebase Authentication, and the name and email are also kept on your phone. VoiceScript has no server of its own. See [Firebase privacy](https://firebase.google.com/support/privacy) | Until you sign out (on-device copy) or delete your account in the app (Firebase record) |
+| **Notification subscription** (only if you turn on Updates and tips) | To send occasional news about the app | Firebase Cloud Messaging, subscribed to a general "updates" topic with no personal data attached | Until you turn it off or uninstall |
+
+## What the app does not do
+
+- It does not collect analytics, crash reports or advertising IDs, and shows no ads.
+- It does not read what you type with other keyboards.
+- It does not record in the background. The microphone is used only after you tap the mic, and Android shows its microphone indicator.
+- It does not use voice in password, number, phone or date fields.
+- It does not read other apps' screens or messages. It only reads text you paste, type, copy, select and send to it, or share to it.
+- It does not store your voice or dictated text on any server.
+- It does not sell or share personal data.
+
+## Permissions
+
+- **Microphone** (`RECORD_AUDIO`): to listen after you tap the mic.
+- **Internet** (`INTERNET`): only for the optional Sign in with Google, update notifications, and the one-time download of the Gujarati translation model.
+- **Notifications** (`POST_NOTIFICATIONS`): asked only when you turn on Updates and tips.
+
+## Your choices and deleting your data
+
+- **Sign out:** Settings → Profile → Sign out.
+- **Reset local data:** Settings → Reset local data erases your spelling settings and personal words from the phone.
+- Uninstalling the app deletes everything VoiceScript stores on your phone.
+
+## Delete your account
+
+If you signed in with Google, you can delete your account at any time:
+
+1. Open VoiceScript → **Settings**.
+2. In the profile card, tap **Delete account**, then **Delete**.
+3. If asked, confirm your Google account once more.
+
+This removes your name, email and sign-in record from Firebase Authentication, turns off update notifications, and erases your personal words and settings on the phone. It cannot be undone. If you can no longer open the app, email harsh.make1998@gmail.com from the address you signed in with and the account will be deleted. VoiceScript keeps your voice and text on no server. To manage data held by Google, visit [myaccount.google.com](https://myaccount.google.com).
+
+## Children
+
+VoiceScript is not directed at children under 13.
+
+## Changes
+
+If this policy changes, the date above changes and the new version is published at the same address.
